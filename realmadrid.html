@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real Madrid</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #111, #1f1f1f);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        nav {
+            background: #000;
+            padding: 20px;
+            border-bottom: 3px solid gold;
+        }
+
+        nav h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            background: gold;
+            color: black;
+            transform: scale(1.05);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background-image: url('https://i.pinimg.com/736x/76/bd/c2/76bdc2f84bea666fbe31c68f54018479.jpg');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 3px solid gold;
+        }
+
+        .hero h2 {
+            background: rgba(0,0,0,0.6);
+            display: inline-block;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 2.5rem;
+        }
+
+        .info {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .info p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+            color: #dddddd;
+        }
+
+        .jugadores {
+            padding: 60px 20px;
+        }
+
+        .jugadores h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .card-personalizada {
+            background: rgba(255,255,255,0.08);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .card-personalizada:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-personalizada img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .contenido-card {
+            padding: 20px;
+        }
+
+        .contenido-card h3 {
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: black;
+            margin-top: 50px;
+            border-top: 3px solid gold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h1>⚽ Real Madrid C.F.</h1>
+
+        <div class="menu">
+
+            <a href="#historia">
+                Historia
+            </a>
+
+            <a href="#jugadores">
+                Jugadores
+            </a>
+
+            <a href="index.html">
+                ⬅ Volver al perfil
+            </a>
+
+        </div>
+
+    </nav>
+
+    <header class="hero">
+
+        <h2>
+            El club más grande del mundo ⚽
+        </h2>
+
+    </header>
+
+    <main class="container">
+
+        <section class="info" id="historia">
+
+            <h2>📖 Historia</h2>
+
+            <p>
+                El Real Madrid es uno de los clubes más exitosos de la historia
+                del fútbol mundial. Ha ganado múltiples títulos nacionales e
+                internacionales y es reconocido por tener algunos de los mejores
+                jugadores de todos los tiempos.
+            </p>
+
+        </section>
+
+        <section class="jugadores" id="jugadores">
+
+            <h2>⭐ Jugadores destacados</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-personalizada">
+
+                        <img src="https://s2-oglobo.glbimg.com/R25LrWEbgOzfG1cplFQwNyuOYdw=/0x0:7192x4795/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/V/z/NsHYPSS02n6GVBFViE9w/107148231-topshot-real-madrids-brazilian-forward-07-vinicius-junior-poses-with-the-trophy-to.jpg"
+                            alt="Vinicius Junior">
+
+                        <div class="contenido-card">
+
+                            <h3>Vinicius Jr</h3>
+
+                            <p>
+                                Delantero brasileño reconocido por su velocidad,
+                                regate y capacidad ofensiva.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-personalizada">
+
+                        <img src="https://cdn.britannica.com/73/276673-050-9BC8EE1D/Jude-Bellingham-with-UEFA-Champions-League-trophy-after-win-June-2024.jpg"
+                            alt="Jude Bellingham">
+
+                        <div class="contenido-card">
+
+                            <h3>Jude Bellingham</h3>
+
+                            <p>
+                                Mediocampista inglés con excelente visión,
+                                técnica y liderazgo.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-personalizada">
+
+                        <img src="https://depor.com/resizer/v2/U3AR267VQ5HYVBSZV2RWPIXSGE.jpg?auth=83e9589766ca6408444fa4e4d194745f868d0a1649413fbf7d6913fdcdb877f3&width=594&height=396&quality=90&smart=true"
+                            alt="Rodrygo Goes">
+
+                        <div class="contenido-card">
+
+                            <h3>Rodrygo Goes</h3>
+
+                            <p>
+                                Futbolista brasileño destacado por su rapidez,
+                                técnica y definición.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-personalizada">
+
+                        <img src="https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250076574.webp"
+                            alt="Kylian Mbappé">
+
+                        <div class="contenido-card">
+
+                            <h3>Kylian Mbappé</h3>
+
+                            <p>
+                                Delantero francés considerado uno de los mejores
+                                futbolistas del mundo.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Hala Madrid 🤍💛
+        </p>
+
+        <p>
+            &copy; 2026
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        alert("Bienvenido a la página del Real Madrid ⚽");
+
+        console.log("Página cargada correctamente");
+
+    </script>
+
+</body>
+
+</html>

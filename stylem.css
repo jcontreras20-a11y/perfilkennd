@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(135deg, #111, #1f1f1f);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.portada {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.portada h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.lema {
+    color: #ccc;
+    font-style: italic;
+}
+
+.foto-perfil {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.foto {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+}
+
+.bloque {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.bloque:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.media {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.btn {
+    background: #ffffff;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ddd;
+}

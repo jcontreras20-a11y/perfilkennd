@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PERFIL PERSONAL</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- FUENTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #111, #1f1f1f);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .portada {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .portada h1 {
+            font-size: 3rem;
+            font-weight: 600;
+        }
+
+        .lema {
+            color: #cccccc;
+            font-style: italic;
+        }
+
+        .foto-perfil {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .foto {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .foto:hover {
+            transform: scale(1.05);
+        }
+
+        .bloque {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .bloque:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .media {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 10px;
+        }
+
+        .btn-personalizado {
+            background: white;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-personalizado:hover {
+            background: #d9d9d9;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #aaaaaa;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- CONTENEDOR -->
+    <main class="container py-5">
+
+        <!-- PORTADA -->
+        <header class="portada">
+
+            <h1>José David Contreras</h1>
+
+            <p class="lema">
+                "Mentalidad de campeón ⚽"
+            </p>
+
+        </header>
+
+        <!-- FOTO -->
+        <section class="foto-perfil">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/Leon_Kennedy_%28Resident_Evil_Requiem%29.jpg/250px-Leon_Kennedy_%28Resident_Evil_Requiem%29.jpg"
+                alt="Imagen de perfil de José David Contreras"
+                class="foto">
+
+        </section>
+
+        <!-- MENÚ -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark rounded p-3 mb-5">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="#">
+                    Mi Perfil
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuNav">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNav">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#intereses">
+                                Intereses
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pasatiempos">
+                                Pasatiempos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#datos">
+                                Datos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#favoritos">
+                                Favoritos
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- BLOQUES -->
+        <section class="row g-4">
+
+            <!-- INTERESES -->
+            <article class="col-md-6" id="intereses">
+
+                <div class="bloque">
+
+                    <h2>⚡ Mis intereses</h2>
+
+                    <ul>
+                        <li>Jugar videojuegos</li>
+                        <li>Ver videos de YouTube</li>
+                        <li>Leer libros</li>
+                        <li>Ver fútbol</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+            <!-- PASATIEMPOS -->
+            <article class="col-md-6" id="pasatiempos">
+
+                <div class="bloque">
+
+                    <h2>🎮 Pasatiempos</h2>
+
+                    <ul>
+                        <li>Jugar fútbol</li>
+                        <li>Jugar League of Legends</li>
+                        <li>Ver anime</li>
+                        <li>Programar</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+            <!-- COMIDA -->
+            <article class="col-md-6">
+
+                <div class="bloque">
+
+                    <h2>🍔 Comida favorita</h2>
+
+                    <ul>
+                        <li>Hamburguesas</li>
+                        <li>Pizza</li>
+                        <li>Comidas rápidas</li>
+                        <li>Pastas con pollo</li>
+                        <li>Arroz con pollo</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+            <!-- DATOS -->
+            <article class="col-md-6" id="datos">
+
+                <div class="bloque">
+
+                    <h2>🔥 Datos curiosos</h2>
+
+                    <p>
+                        Jugué en la selección Santander y estuve cerca de jugar
+                        en un equipo de República Checa.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- IMAGEN FAVORITA -->
+            <article class="col-md-6">
+
+                <div class="bloque">
+
+                    <h2>⚽ Equipo favorito</h2>
+
+                    <img src="https://1000marcas.net/wp-content/uploads/2020/01/logo-Real-Madrid.png"
+                        alt="Escudo oficial del Real Madrid"
+                        class="media">
+
+                    <p class="mt-3">
+                        El Real Madrid es mi equipo favorito.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- GIF -->
+            <article class="col-md-6">
+
+                <div class="bloque">
+
+                    <h2>⚽ GIF favorito</h2>
+
+                    <img src="https://i.pinimg.com/originals/ef/44/5d/ef445d78833329b14ddb74208a35a67d.gif"
+                        alt="GIF relacionado con fútbol"
+                        class="media">
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- FAVORITOS -->
+        <section class="row g-4 mt-4" id="favoritos">
+
+            <!-- REAL MADRID -->
+            <article class="col-md-6">
+
+                <div class="bloque">
+
+                    <h2>⚽ Real Madrid</h2>
+
+                    <p>
+                        Conoce más sobre mi equipo favorito.
+                    </p>
+
+                    <a href="realmadrid.html"
+                        class="btn-personalizado">
+
+                        Ver más
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- RESIDENT EVIL -->
+            <article class="col-md-6">
+
+                <div class="bloque">
+
+                    <h2>🧟 Resident Evil 9</h2>
+
+                    <p>
+                        Descubre mi saga favorita de terror.
+                    </p>
+
+                    <a href="revil.html"
+                        class="btn-personalizado">
+
+                        Ver más
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>
+                &copy; 2026 José David Contreras. 
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // MENSAJE DE BIENVENIDA
+        alert("Bienvenido al perfil de José David Contreras ⚽");
+
+        // EFECTO EN TÍTULO
+        console.log("Página cargada correctamente");
+
+    </script>
+
+</body>
+
+</html>

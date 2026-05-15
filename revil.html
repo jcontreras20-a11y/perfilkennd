@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resident Evil 9 - Leon Kennedy</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- FUENTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #0d0d0d, #1c1c1c);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        nav {
+            background: #000;
+            padding: 20px;
+            border-bottom: 3px solid crimson;
+        }
+
+        nav h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            background: crimson;
+            transform: scale(1.05);
+        }
+
+        .hero {
+            background-image: url('https://images6.alphacoders.com/115/1151978.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            text-align: center;
+            border-bottom: 3px solid crimson;
+        }
+
+        .hero h2 {
+            background: rgba(0,0,0,0.7);
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 20px;
+            font-size: 3rem;
+        }
+
+        .info {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .info p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+            color: #dddddd;
+        }
+
+        .galeria {
+            padding: 60px 20px;
+        }
+
+        .galeria h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .card-galeria {
+            background: rgba(255,255,255,0.08);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            height: 100%;
+        }
+
+        .card-galeria:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-galeria img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .contenido {
+            padding: 20px;
+        }
+
+        .contenido p {
+            color: #cccccc;
+        }
+
+        .video {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .video img {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255,0,0,0.4);
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 3px solid crimson;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+
+        <h1>🧟 Resident Evil 9</h1>
+
+        <div class="menu">
+
+            <a href="#historia">
+                Historia
+            </a>
+
+            <a href="#galeria">
+                Galería
+            </a>
+
+            <a href="index.html">
+                ⬅ Volver
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+
+        <h2>
+            Leon S. Kennedy
+        </h2>
+
+    </header>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <!-- HISTORIA -->
+        <section class="info" id="historia">
+
+            <h2>📖 Historia</h2>
+
+            <p>
+                Leon S. Kennedy es uno de los personajes más icónicos
+                de la saga Resident Evil. Desde sus inicios como policía
+                novato en Raccoon City, ha enfrentado múltiples amenazas
+                biológicas y organizaciones peligrosas.
+            </p>
+
+            <br>
+
+            <p>
+                Gracias a su inteligencia, habilidades de combate y valentía,
+                se convirtió en un agente especial capaz de sobrevivir
+                a situaciones extremas y combatir el bioterrorismo.
+            </p>
+
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="galeria" id="galeria">
+
+            <h2>🖼️ Galería</h2>
+
+            <div class="row g-4">
+
+                <!-- IMAGEN 1 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-galeria">
+
+                        <img src="https://i.pinimg.com/736x/fb/58/b6/fb58b66ed2f4f7578f9217b784223d18.jpg"
+                            alt="Leon Kennedy">
+
+                        <div class="contenido">
+
+                            <p>
+                                Leon Kennedy salva a Grace de un accidente en helicóptero.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- IMAGEN 2 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-galeria">
+
+                        <img src="https://i.pinimg.com/736x/bb/46/e8/bb46e84ea2ee308538c827a862c00213.jpg"
+                            alt="Leon moderno">
+
+                        <div class="contenido">
+
+                            <p>
+                                Derrota a Victor Guideon que es el antagonista principal de la historia, y se cura de la enfermedad de Raccon City.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- IMAGEN 3 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-galeria">
+
+                        <img src="https://i.pinimg.com/736x/ba/f5/18/baf518da5897e246aaa348785c24d47d.jpg"
+                            alt="Leon combate">
+
+                        <div class="contenido">
+
+                            <p>
+                                Visita al edificio psiquiátrico donde viene a investigar múltiples muertes. 
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- IMAGEN 4 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card-galeria">
+
+                        <img src="https://i.pinimg.com/736x/3b/66/7c/3b667c25ba521a4ccb8033305823e7d4.jpg"
+                            alt="Resident Evil">
+
+                        <div class="contenido">
+
+                            <p>
+                                Final donde mata Victor Guideon. 
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GIF -->
+        <section class="video">
+
+            <h2 class="mb-4">
+                🎬 Animación
+            </h2>
+
+            <img src="https://i.pinimg.com/originals/1f/59/09/1f59090081d85971891f65b17f22c72a.gif"
+                alt="GIF Resident Evil">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Survive the horror 🧟
+        </p>
+
+        <p>
+            &copy; 2026
+             Resident Evil 9 - Leon Kennedy
+        </p>
+
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        alert("Bienvenido al mundo de Resident Evil 🧟");
+
+        console.log("Página cargada correctamente");
+
+    </script>
+
+</body>
+
+</html>
